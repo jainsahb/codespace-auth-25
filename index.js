@@ -1,1 +1,9 @@
-console.log("Namaste JS codespaces");
+// console.log("Namaste JS codespaces");
+
+
+const app = require('./app')
+const {PORT} = process.env
+
+app.listen(PORT, () => {
+    console.log(`Server is Running at port: ${PORT}`);
+})
